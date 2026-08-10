@@ -69,22 +69,23 @@ Module description comes here.
 #+end_org """
 ####+END:
 
-# ####+BEGIN: b:py3:cs:framework/imports :basedOn "classification"
+#####+BEGIN: b:py3:cs:framework/imports :basedOn "classification"
 """ #+begin_org
 *  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_ _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_ [[elisp:(outline-show-branches+toggle)][|=]] [[elisp:(bx:orgm:indirectBufOther)][|>]] *[[elisp:(blee:ppmm:org-mode-toggle)][|N]]*  CsFrmWrk   [[elisp:(outline-show-subtree+toggle)][||]] *Imports* =Based on Classification=cs-u=
 #+end_org """
-from bisos import b
+from bisos import b  # noqa: E402
 from bisos.b import cs
 from bisos.b import b_io
+from bisos.common import csParam
 
 import collections
-# ####+END:
+#####+END:
 
 import atexit
 
 from bisos.csSeed import seedsLib
 
-seedCSMU = 'addCmnds-seed.cs'
+seedCSXU = 'addCmnds-seed.cs'
 
 ####+BEGIN: b:py3:cs:func/typing :funcName "atexit_plantWithWhich" :funcType "extTyped" :comment "expects seedGraphviz.cs" :deco "atexit.register"
 """ #+begin_org
@@ -93,12 +94,13 @@ seedCSMU = 'addCmnds-seed.cs'
 @atexit.register
 def atexit_plantWithWhich(
 ####+END:
+        seedName: str=seedCSXU,
 ) -> None:
     """ #+begin_org
 ** [[elisp:(org-cycle)][| *DocStr | ] shim over b.importFile.plantWithWhich
     #+end_org """
 
-    seedsLib.plantWithWhich(seedCSMU)
+    seedsLib.plantWithWhich(seedCSXU)
 
 
 ####+BEGIN: b:py3:cs:framework/endOfFile :basedOn "classification"

@@ -102,7 +102,7 @@ bisos.csSeed Blee-Panles are in ./panels directory.
 From within Blee and BISOS these panles are accessible under the
 Blee "Panels" menu.
 
-See [[file:./py3/panels/_nodeBase_/fullUsagePanel-en.org]] for a starting point.
+See [[file:./py3/panels/bisos.csSeed/_nodeBase_/fullUsagePanel-en.org]] for a starting point.
 
 * Support
 
